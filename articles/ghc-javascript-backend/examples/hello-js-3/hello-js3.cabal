@@ -80,7 +80,8 @@ executable hello-js3
     -- Other library packages from which modules are imported.
     build-depends:
       base >=4.20.0.0,
-      containers
+      containers,
+      try-greeting
 
     -- Directories containing source files.
     hs-source-dirs:   app
